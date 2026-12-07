@@ -21,6 +21,6 @@ I build **practical AI applications** — turning LLM capabilities into products
 ### GitHub snapshot
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=ailuckly&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=true" alt="GitHub stats" height="165" />
-  <img src="https://streak-stats.demolab.com/?user=ailuckly&theme=tokyonight&hide_border=true" alt="GitHub streak" alt="Top languages" height="165"/>
+  <img src="./profile/stats.svg" alt="GitHub stats" height="165" />
+  <img src="https://streak-stats.demolab.com/?user=ailuckly&theme=tokyonight&hide_border=true" alt="GitHub streak" height="165"/>
 </p>
